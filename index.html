@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BurguerFood - Fast Food</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header/Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="https://img.icons8.com/?size=100&id=zcIXxtVQHg34&format=png&color=FFFFFF" alt="BurgerMax Logo" class="logo-img">
+                <span>BurguerFood</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Cardápio</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="cart-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"/>
+                    <circle cx="20" cy="21" r="1"/>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg>
+                <span class="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Bem-vindo ao BurguerFood</h1>
+            <p>Os melhores hamburgueres da cidade!</p>
+            <button class="cta-button">Fazer Pedido</button>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <h2>Nosso Cardápio</h2>
+        <div class="menu-filters">
+            <button class="filter-btn active" data-filter="todos">Todos</button>
+            <button class="filter-btn" data-filter="burgers">Hambúrgueres</button>
+            <button class="filter-btn" data-filter="pizzas">Pizzas</button>
+            <button class="filter-btn" data-filter="acompanhamentos">Acompanhamentos</button>
+            <button class="filter-btn" data-filter="bebidas">Bebidas</button>
+        </div>
+        <div class="menu-container">
+            <div class="menu-item" data-category="burgers">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop" alt="Hamburger Clássico">
+                </div>
+                <h3>Hamburger Clássico</h3>
+                <p class="description">Pão, carne, queijo e alface</p>
+                <p class="price">R$ 25,00</p>
+                <button class="add-btn">+ Adicionar</button>
+            </div>
+
+            <div class="menu-item" data-category="burgers">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=400&h=300&fit=crop" alt="Hamburger Premium">
+                </div>
+                <h3>Hamburger Premium</h3>
+                <p class="description">Dupla carne, 2 queijos, bacon</p>
+                <p class="price">R$ 35,00</p>
+                <button class="add-btn">+ Adicionar</button>
+            </div>
+
+            <div class="menu-item" data-category="burgers">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=400&h=300&fit=crop" alt="Hamburger Picante">
+                </div>
+                <h3>Hamburger Picante</h3>
+                <p class="description">Carne suculenta com jalapeño</p>
+                <p class="price">R$ 28,00</p>
+                <button class="add-btn">+ Adicionar</button>
+            </div>
+
+            <div class="menu-item" data-category="pizzas">
+                <div class="product-image">
+                    <img src="https://redefoodservice.com.br/wp-content/uploads/2023/07/Pizza-Quatro-Queijos.jpg" alt="Pizza Mozzarella">
+                </div>
+                <h3>Pizza Mozzarella</h3>
+                <p class="description">Molho, queijo e orégano</p>
+                <p class="price">R$ 35,00</p>
+                <button class="add-btn">+ Adicionar</button>
+            </div>
+
+            <div class="menu-item" data-category="pizzas">
+                <div class="product-image">
+                    <img src="https://ik.imagekit.io/etw8ujruy7c/tr:q-65,f-webp,w-800,c-limit,pr-true/armazem_colonia_priscila_sass_1tjBWpBDN.jpeg" alt="Pizza Especial">
+                </div>
+                <h3>Pizza Especial</h3>
+                <p class="description">Carnes variadas e vegetais</p>
+                <p class="price">R$ 45,00</p>
+                <button class="add-btn">+ Adicionar</button>
+            </div>
+
+            <div class="menu-item" data-category="acompanhamentos">
+                <div class="product-image">
+                    <img src="https://pommitz.com.br/wp-content/uploads/2024/05/tipos-de-batata-frita.jpg" alt="Batata Frita Premium">
+                </div>
+                <h3>Batata Frita Premium</h3>
+                <p class="description">Crocante e dourada</p>
+                <p class="price">R$ 15,00</p>
+                <button class="add-btn">+ Adicionar</button>
+            </div>
+
+            <div class="menu-item" data-category="acompanhamentos">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?w=400&h=300&fit=crop" alt="Sanduíche Natural">
+                </div>
+                <h3>Sanduíche Natural</h3>
+                <p class="description">Pão integral com legumes</p>
+                <p class="price">R$ 18,00</p>
+                <button class="add-btn">+ Adicionar</button>
+            </div>
+
+            <div class="menu-item" data-category="bebidas">
+                <div class="product-image">
+                    <img src="https://italianpizzaria.entregasok.com.br/_core/_uploads//2024/07/1521090724chika2fadf.jpg" alt="Refrigerante 2L">
+                </div>
+                <h3>Refrigerante 2L</h3>
+                <p class="description">Bebida gelada refrescante</p>
+                <p class="price">R$ 12,00</p>
+                <button class="add-btn">+ Adicionar</button>
+            </div>
+
+            <div class="menu-item" data-category="bebidas">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400&h=300&fit=crop" alt="Suco Natural">
+                </div>
+                <h3>Suco Natural</h3>
+                <p class="description">Suco fresco de frutas</p>
+                <p class="price">R$ 10,00</p>
+                <button class="add-btn">+ Adicionar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="sobre">
+        <h2>Sobre Nós</h2>
+        <p>Somos um fast food dedicado a servir comida de qualidade com agilidade e sabor incomparável.</p>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="contato">
+        <h2>Entre em Contato</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Seu Nome" required>
+            <input type="email" placeholder="Seu Email" required>
+            <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+            <button type="submit" class="cta-button">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 BurgerMax. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Modal de Checkout -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Finalizar Pedido</h2>
+                <button class="close-btn">&times;</button>
+            </div>
+
+            <div class="checkout-container">
+                <!-- Resumo do Pedido -->
+                <div class="checkout-section">
+                    <h3>📦 Seu Pedido</h3>
+                    <div class="order-summary">
+                        <div id="cart-items">
+                            <p class="empty-cart">Nenhum item no carrinho</p>
+                        </div>
+                        <div class="order-total">
+                            <div class="total-line">
+                                <span>Subtotal:</span>
+                                <span id="subtotal">R$ 0,00</span>
+                            </div>
+                            <div class="total-line">
+                                <span>Frete:</span>
+                                <span id="shipping-cost">R$ 0,00</span>
+                            </div>
+                            <div class="total-line total-value">
+                                <span>Total:</span>
+                                <span id="total">R$ 0,00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dados do Cliente -->
+                <div class="checkout-section">
+                    <h3>👤 Dados Pessoais</h3>
+                    <form class="checkout-form">
+                        <div class="form-group">
+                            <label for="customer-name">Nome Completo *</label>
+                            <input type="text" id="customer-name" placeholder="Seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="customer-phone">Telefone *</label>
+                            <input type="tel" id="customer-phone" placeholder="(11) 99999-9999" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="customer-email">Email *</label>
+                            <input type="email" id="customer-email" placeholder="seu@email.com" required>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Endereço de Entrega -->
+                <div class="checkout-section">
+                    <h3>🏠 Endereço de Entrega</h3>
+                    <form class="checkout-form">
+                        <div class="form-group">
+                            <label for="customer-address">Rua *</label>
+                            <input type="text" id="customer-address" placeholder="Rua, número" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customer-city">Cidade *</label>
+                                <input type="text" id="customer-city" placeholder="Sua cidade" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="customer-zip">CEP *</label>
+                                <input type="text" id="customer-zip" placeholder="00000-000" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="customer-complement">Complemento</label>
+                            <input type="text" id="customer-complement" placeholder="Apto, andar, etc (opcional)">
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Opções de Entrega -->
+                <div class="checkout-section">
+                    <h3>🚚 Opções de Entrega</h3>
+                    <div class="delivery-options">
+                        <div class="delivery-option">
+                            <input type="radio" id="delivery-normal" name="delivery" value="normal" checked>
+                            <label for="delivery-normal">
+                                <span class="option-title">Entrega Normal</span>
+                                <span class="option-time">30-45 minutos</span>
+                                <span class="option-price">R$ 5,00</span>
+                            </label>
+                        </div>
+                        <div class="delivery-option">
+                            <input type="radio" id="delivery-express" name="delivery" value="express">
+                            <label for="delivery-express">
+                                <span class="option-title">Entrega Express</span>
+                                <span class="option-time">15-20 minutos</span>
+                                <span class="option-price">R$ 12,00</span>
+                            </label>
+                        </div>
+                        <div class="delivery-option">
+                            <input type="radio" id="delivery-pickup" name="delivery" value="pickup">
+                            <label for="delivery-pickup">
+                                <span class="option-title">Retirar no Local</span>
+                                <span class="option-time">10-15 minutos</span>
+                                <span class="option-price">Grátis</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Método de Pagamento -->
+                <div class="checkout-section">
+                    <h3>💳 Método de Pagamento</h3>
+                    <div class="payment-options">
+                        <div class="payment-option">
+                            <input type="radio" id="payment-credit" name="payment" value="credit" checked>
+                            <label for="payment-credit">
+                                <span class="payment-icon">💳</span>
+                                <span>Cartão de Crédito</span>
+                            </label>
+                        </div>
+                        <div class="payment-option">
+                            <input type="radio" id="payment-debit" name="payment" value="debit">
+                            <label for="payment-debit">
+                                <span class="payment-icon">🏧</span>
+                                <span>Cartão de Débito</span>
+                            </label>
+                        </div>
+                        <div class="payment-option">
+                            <input type="radio" id="payment-pix" name="payment" value="pix">
+                            <label for="payment-pix">
+                                <span class="payment-icon">📱</span>
+                                <span>PIX</span>
+                            </label>
+                        </div>
+                        <div class="payment-option">
+                            <input type="radio" id="payment-cash" name="payment" value="cash">
+                            <label for="payment-cash">
+                                <span class="payment-icon">💵</span>
+                                <span>Dinheiro</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Dados do Cartão -->
+                    <div id="card-details" class="card-details">
+                        <div class="form-group">
+                            <label for="card-number">Número do Cartão</label>
+                            <input type="text" id="card-number" placeholder="0000 0000 0000 0000" maxlength="19">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="card-holder">Titular</label>
+                                <input type="text" id="card-holder" placeholder="Nome no cartão">
+                            </div>
+                            <div class="form-group">
+                                <label for="card-expiry">Validade</label>
+                                <input type="text" id="card-expiry" placeholder="MM/AA" maxlength="5">
+                            </div>
+                            <div class="form-group">
+                                <label for="card-cvv">CVV</label>
+                                <input type="text" id="card-cvv" placeholder="000" maxlength="3">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PIX QR Code -->
+                    <div id="pix-details" class="pix-details" style="display: none;">
+                        <p class="pix-info">Escaneie o QR Code com seu app bancário:</p>
+                        <div class="pix-qrcode">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=00020126580014br.gov.bcb.pix0136xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx52040000530398654061" alt="QR Code PIX">
+                        </div>
+                    </div>
+
+                    <!-- Observações -->
+                    <div class="form-group">
+                        <label for="order-notes">Observações (Opcional)</label>
+                        <textarea id="order-notes" placeholder="Alguma observação ou preferência especial?" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- Botões de Ação -->
+                <div class="checkout-actions">
+                    <button type="button" class="btn-cancel">Cancelar</button>
+                    <button type="button" class="btn-confirm" id="confirm-order">Confirmar Pedido - <span id="final-total">R$ 0,00</span></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
